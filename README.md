@@ -7,7 +7,10 @@
 
 ## Project Photo
 
-![STM32 Radar Project Setup](http://googleusercontent.com/image_collection/image_retrieval/3186016781346368325_0)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cca5a639-12e5-425f-8309-87369bc65d4f" width="380">
+</p>
+
 
 ## 📜 Abstract
 The **Defence Radar System** is an embedded real-time object detection and tracking project designed to simulate radar-like surveillance. It employs an ultrasonic sensor mounted on a servo motor to continuously scan a semi-circular area. When an obstacle is detected, the system calculates its distance and visually represents its position on a **0.96-inch OLED display (SSD1306)** as a transient radar "blip." This project demonstrates the integration of sensor data acquisition, precision **PWM servo control**, and **I²C graphics rendering** on the ARM Cortex-M4 architecture of the STM32F401CCUX, using highly optimized, bare-metal C code.
